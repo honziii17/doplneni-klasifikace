@@ -1,0 +1,194 @@
+.navbar {
+    background-color: black;
+    font-size: 15px;
+    font-family: system-ui, 'Segoe UI', 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: white;
+    display: flex;
+    gap: 300px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    width: 100%;
+    margin: 0;
+    padding: 15px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    transition: color 0,1s ease;
+}
+
+.navbar a:hover {
+    text-decoration: dashed;
+    color: aquamarine;
+}
+
+body {
+    background-color: black;
+    display: flex;
+    margin: 0;
+    padding: 17px;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    font-family: sans-serif;
+    color: white;
+}
+
+.link {
+    padding-bottom: 5px;
+    font-size: 15px;
+}
+
+p {
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+    top: 50px;
+}
+
+h1 {
+    color: white;
+    font-size: 36px;
+    margin-top: 0;
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+}
+
+h2 {
+    color: white;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 0;
+    text-align: center;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+h3 {
+    color: white;
+    font-size: 30px;
+    margin-top: 0;
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+}
+
+.image-container {
+    position: relative;
+    width: 750px;
+    height: 400px;
+    background-image: url('Elafonisi Wallpaper.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-container a {
+    color: white;
+    font-size: 2rem;
+    text-shadow: 2px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-family: system-ui, 'Segoe UI', 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.image-container a:hover {
+    color: aquamarine;
+}
+
+.pagination {
+    bottom: 30px;
+    position: fixed;
+    justify-content: center;
+    background-color: white;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    border-top: 2px solid white;
+    gap: 8px;
+}
+ 
+.pagination a {
+    color: #333;
+    padding: 10px 16px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    border: 1px solid wheat;
+    background: white;
+}
+      
+.pagination a:hover {
+    background: green;
+    color: white;
+    border-color: green;
+    transform: translateY(-2px);
+}
+      
+.pagination a.active {
+    background: green; 
+    color: white;
+    border: 1px solid green;
+}
+
+.destinations {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+}
+  
+.destination {
+    width: 200px;
+    height: 120px;
+    background-color: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+  
+.destination:hover {
+    transform: scale(1.05);
+    background-color: #bbb;
+}
+
+body.light {
+    background-color: white;
+    color: black;
+}
+
+.theme-btn {
+    position: absolute;
+    top: 67px;
+    right: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.content {
+    padding: 80px 20px;
+    text-align: center;
+    
+}
+
+body.light, 
+body.light * {
+    background-color: white !important;
+    color: black !important;
+}

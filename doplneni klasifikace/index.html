@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html lang="cs">
+<head>
+     <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles2.css">
+    <style>
+
+p {
+    font-size: 16px;
+    top: 5px;
+}
+
+a:hover {
+    text-decoration: none;
+    color: aquamarine;
+}
+
+.image-container {
+    top: 15px;
+}
+
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="link"><a href="index.html">DOMOVSKÁ STRÁNKA</a></div>
+        <div class="link"><a href="podrobnosti.html">PODROBNOSTI</a></div>
+    </nav>
+
+    <button class="theme-btn" onclick="toggleTheme()">Přepnout režim</button>
+
+    <br>
+
+    <div class="search-filter">
+        <input type="text" placeholder="Hledat..." class="search-box" id="searchInput">
+        <select class="filter-box" id="filterSelect">
+          <option value="">Vše</option>
+          <option value="plaz">Pláž</option>
+          <option value="mesto">Město</option>
+        </select>
+      </div>
+
+    <div class="destinations">
+        <div class="destination" data-type="plaz">
+          <h2>Elafonisi</h2>
+        </div>
+        <div class="destination" data-type="mesto">
+          <h2>Londýn</h2>
+        </div>
+        <div class="destination" data-type="plaz">
+          <h2>Mallorca</h2>
+        </div>
+        <div class="destination" data-type="mesto">
+            <h2>Špilberk</h2>
+          </div>
+      </div>
+
+    <div class="text-block">
+        <h1><big>MOJE DESTINACE</big></h1>
+        <br>
+        <p style="font-family: sans-serif;">
+            Tato stránka slouží jako katalog nejlepších destinací, které jsem navštívil, více najdete v 
+            <a href="podrobnosti.html" title="Přejít na podrobnosti">podrobnosti.</a>
+        </p>
+    </div>
+
+    <div class="image-container">
+        <a href="elafonisi.html">Elafonisi</a>
+    </div>
+
+      <div class="pagination">
+        <a href="index.html" class="active">1</a>
+        <a href="page2.html">2</a>
+        <a href="page3.html">3</a>
+        <a href="page4.html">4</a>
+    </div>
+    
+    <script src="filter.js"></script>
+</body>
+
+</html>
